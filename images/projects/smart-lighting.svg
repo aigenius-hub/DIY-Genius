@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="500" height="300" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="500" height="300" fill="#1a1a2e"/>
+  
+  <!-- Room outline -->
+  <rect x="50" y="50" width="400" height="200" fill="#16213e" stroke="#0f3460" stroke-width="2"/>
+  
+  <!-- Floor -->
+  <rect x="50" y="200" width="400" height="50" fill="#0f3460"/>
+  
+  <!-- Smart lights -->
+  <circle cx="100" cy="80" r="20" fill="#e94560" opacity="0.9">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="3s" repeatCount="indefinite" />
+  </circle>
+  
+  <circle cx="200" cy="80" r="20" fill="#4d79ff" opacity="0.8">
+    <animate attributeName="opacity" values="0.6;0.9;0.6" dur="4s" repeatCount="indefinite" />
+  </circle>
+  
+  <circle cx="300" cy="80" r="20" fill="#00cc99" opacity="0.7">
+    <animate attributeName="opacity" values="0.5;0.8;0.5" dur="5s" repeatCount="indefinite" />
+  </circle>
+  
+  <circle cx="400" cy="80" r="20" fill="#ffcc00" opacity="0.9">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="2.5s" repeatCount="indefinite" />
+  </circle>
+  
+  <!-- Light beams -->
+  <path d="M100 100 L130 200" stroke="#e94560" stroke-width="2" opacity="0.3" />
+  <path d="M100 100 L70 200" stroke="#e94560" stroke-width="2" opacity="0.3" />
+  <ellipse cx="100" cy="200" rx="30" ry="10" fill="#e94560" opacity="0.2" />
+  
+  <path d="M200 100 L230 200" stroke="#4d79ff" stroke-width="2" opacity="0.3" />
+  <path d="M200 100 L170 200" stroke="#4d79ff" stroke-width="2" opacity="0.3" />
+  <ellipse cx="200" cy="200" rx="30" ry="10" fill="#4d79ff" opacity="0.2" />
+  
+  <path d="M300 100 L330 200" stroke="#00cc99" stroke-width="2" opacity="0.3" />
+  <path d="M300 100 L270 200" stroke="#00cc99" stroke-width="2" opacity="0.3" />
+  <ellipse cx="300" cy="200" rx="30" ry="10" fill="#00cc99" opacity="0.2" />
+  
+  <path d="M400 100 L430 200" stroke="#ffcc00" stroke-width="2" opacity="0.3" />
+  <path d="M400 100 L370 200" stroke="#ffcc00" stroke-width="2" opacity="0.3" />
+  <ellipse cx="400" cy="200" rx="30" ry="10" fill="#ffcc00" opacity="0.2" />
+  
+  <!-- Smart home hub -->
+  <rect x="225" y="150" width="50" height="20" rx="5" fill="#ffffff" />
+  <circle cx="235" cy="160" r="5" fill="#00cc99">
+    <animate attributeName="fill" values="#00cc99;#4d79ff;#e94560;#ffcc00;#00cc99" dur="5s" repeatCount="indefinite" />
+  </circle>
+  <rect x="245" y="155" width="25" height="2" fill="#333333" />
+  <rect x="245" y="160" width="20" height="2" fill="#333333" />
+  <rect x="245" y="165" width="15" height="2" fill="#333333" />
+  
+  <!-- Text label -->
+  <text x="250" y="240" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">Smart Home Lighting</text>
+</svg>
